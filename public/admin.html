@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel da Lanchonete</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container admin-container">
+    <h1>Painel Administrativo</h1>
+    <section id="loginSection" class="admin-section">
+      <h2>Login do Proprietário</h2>
+      <form id="loginForm">
+        <label>Usuário</label>
+        <input type="text" id="adminUser" required />
+        <label>Senha</label>
+        <input type="password" id="adminPassword" required />
+        <button type="submit" class="btn btn-primary">Entrar</button>
+      </form>
+      <div id="loginError" class="error-message"></div>
+    </section>
+
+    <section id="dashboard" class="admin-section hidden">
+      <div class="dashboard-grid">
+        <div>
+          <h2>Pedidos</h2>
+          <div id="orders"></div>
+        </div>
+        <div>
+          <h2>Clientes</h2>
+          <div id="customers"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

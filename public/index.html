@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lanchonete Online</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Bem-vindo à Nossa Lanchonete</h1>
+      <p>Confira as promoções do dia e faça seu pedido com entrega rápida.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section promotions">
+      <h2>Promoções do Dia</h2>
+      <div id="promotions" class="card-grid"></div>
+    </section>
+
+    <section class="section categories">
+      <h2>Categorias</h2>
+      <div id="categories" class="category-list"></div>
+    </section>
+
+    <section class="section products">
+      <h2>Produtos</h2>
+      <div id="products" class="card-grid"></div>
+    </section>
+
+    <section class="section cart-section">
+      <div class="cart-card">
+        <h2>Seu Pedido</h2>
+        <div id="cartItems"></div>
+        <div class="cart-total">
+          <strong>Total:</strong> R$ <span id="cartTotal">0.00</span>
+        </div>
+      </div>
+
+      <div class="customer-card">
+        <h2>Cadastro / Finalizar Pedido</h2>
+        <form id="orderForm">
+          <label>Nome</label>
+          <input type="text" id="name" required />
+          <label>Telefone</label>
+          <input type="text" id="phone" required />
+          <label>Endereço</label>
+          <input type="text" id="address" required />
+          <label>Forma de Pagamento</label>
+          <select id="paymentMethod" required>
+            <option value="Dinheiro">Dinheiro</option>
+            <option value="Cartão">Cartão</option>
+            <option value="PIX">PIX</option>
+          </select>
+          <button type="submit" class="btn btn-primary">Enviar Pedido</button>
+        </form>
+        <div id="orderResult" class="order-result"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
